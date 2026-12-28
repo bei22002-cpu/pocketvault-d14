@@ -122,7 +122,15 @@
       margin-bottom: 12px;
       background: #102024;
     }
+    @media screen and (max-width: 480px) { .grid { grid-template-columns: 1fr 1fr; } .top { flex-wrap: wrap; } .meta { text-align: left; } }
   </style>
+<link rel="manifest" href="/pocketvault-d14/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/pocketvault-d14/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PocketVault">
+<meta name="theme-color" content="#071116">
+<script>if('serviceWorker' in navigator && /^http/.test(location.protocol)) addEventListener('load', () => navigator.serviceWorker.register('/pocketvault-d14/sw.js', { scope: '/pocketvault-d14/' }).catch(() => {}));</script>
 </head>
 <body>
   <a class="btn noprint" href="d14-product-pitch.html">Open presentation deck</a>

@@ -41,6 +41,13 @@
     .beats{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}
     .beat{border:1px solid var(--line);padding:4px 10px;border-radius:999px;font-size:.75rem;color:var(--muted)}
   </style>
+<link rel="manifest" href="/pocketvault-d14/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/pocketvault-d14/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PocketVault">
+<meta name="theme-color" content="#071116">
+<script>if('serviceWorker' in navigator && /^http/.test(location.protocol)) addEventListener('load', () => navigator.serviceWorker.register('/pocketvault-d14/sw.js', { scope: '/pocketvault-d14/' }).catch(() => {}));</script>
 </head>
 <body>
   <header>
